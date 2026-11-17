@@ -19,10 +19,10 @@ L'accent de couleur est porté par un **lavande/violet (#b39df3)**, apportant un
 ---
 
 ##  Structure du Projet
-* `index.html` : Accueil et présentation.
-* `projets.html` : Galerie globale des travaux.
+* `index.html` : Accueil, présentation et sélection de quatre projets.
+* `projets.html` : Galerie de tous les projets, classés par catégories.
 * `contact.html` : Formulaire interactif.
-* `games/` : Dossier contenant les sources des mini-jeux.
+* `casse-brique/` et `memory/` : Sources des mini-jeux.
 * `assets/` :
     * `img/` : Photographies, logos et visuels de branding.
     * `pdf/` : Versions haute définition des affiches de villes.
