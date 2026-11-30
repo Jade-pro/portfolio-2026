@@ -2002,6 +2002,15 @@ footer {
 .project-page .footer-content .legal-text { color: #9994b2; font: 9px/1.6 'Space Grotesk', sans-serif; }
 .project-page .footer-socials a { color: #83baff; font: 10px 'DM Mono', monospace; letter-spacing: .5px; }
 
+.la-table-gironde-bg { background-image: url('assets/img/la-table-gironde/cabane-arcachon.jpg'); background-position: center 55%; }
+.table-campaign-gallery { margin: 30px 0 52px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; align-items: start; }
+.table-campaign-gallery figure { min-width: 0; margin: 0; border: 1px solid #d8d4e9; background: #e8e4f6; }
+.table-campaign-gallery img { width: 100%; height: auto; display: block; }
+.table-campaign-gallery figcaption { padding: 10px 12px; color: #625e79; font: 10px/1.5 'DM Mono', monospace; }
+.project-page .instagram-carousel .carousel-slide img { width: 100%; height: auto; max-height: 700px; object-fit: contain; background: #14112a; }
+.project-page .instagram-carousel .carousel-btn:focus-visible { outline: 3px solid #c8befa; outline-offset: 3px; }
+.project-page .table-gironde-reel { width: 100%; height: auto; display: block; aspect-ratio: 16 / 9; background: #14112a; }
+
 @media (max-width: 700px) {
     .project-page .project-detail { padding: 102px 6% 70px; }
     .project-page .project-hero { height: 360px; margin-bottom: 47px; }
@@ -2014,6 +2023,11 @@ footer {
     .project-page .carousel-slide img { height: 300px; }
     .project-page .footer-container { align-items: flex-start; }
     .project-page .footer-content { min-width: 0; }
+    .table-campaign-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+}
+
+@media (max-width: 420px) {
+    .table-campaign-gallery { grid-template-columns: 1fr; }
 }
 
 /* --- HOMEPAGE: EDITORIAL PROJECT COLLAGE --- */

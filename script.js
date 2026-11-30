@@ -47,12 +47,14 @@ if (lightbox) {
 }
 
 // --- LOGIQUE CARROUSEL ---
-const wrapper = document.querySelector('.carousel-wrapper');
-const slides = document.querySelectorAll('.carousel-slide');
-const nextBtn = document.querySelector('.carousel-btn.next');
-const prevBtn = document.querySelector('.carousel-btn.prev');
+document.querySelectorAll('.carousel-container').forEach(carousel => {
+    const wrapper = carousel.querySelector('.carousel-wrapper');
+    const slides = carousel.querySelectorAll('.carousel-slide');
+    const nextBtn = carousel.querySelector('.carousel-btn.next');
+    const prevBtn = carousel.querySelector('.carousel-btn.prev');
 
-if (wrapper && slides.length > 0) {
+    if (!wrapper || slides.length === 0 || !nextBtn || !prevBtn) return;
+
     let slideIndex = 0;
 
     function updateCarousel() {
@@ -68,7 +70,7 @@ if (wrapper && slides.length > 0) {
         slideIndex = (slideIndex - 1 + slides.length) % slides.length;
         updateCarousel();
     });
-}
+});
 
 // --- LOGIQUE MENU BURGER (UNIQUE ET NETTOYÉE) ---
 document.addEventListener('DOMContentLoaded', () => {
