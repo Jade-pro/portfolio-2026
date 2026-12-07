@@ -96,4 +96,22 @@ document.addEventListener('DOMContentLoaded', () => {
             });
         });
     }
+
+    const categoryButtons = Array.from(document.querySelectorAll('.catalogue-category'));
+
+    categoryButtons.forEach(button => {
+        button.addEventListener('click', () => {
+            const selectedPanel = document.getElementById(button.dataset.categoryTarget);
+            if (!selectedPanel) return;
+
+            categoryButtons.forEach(categoryButton => {
+                const isSelected = categoryButton === button;
+                categoryButton.classList.toggle('is-active', isSelected);
+                categoryButton.setAttribute('aria-pressed', String(isSelected));
+
+                const panel = document.getElementById(categoryButton.dataset.categoryTarget);
+                if (panel) panel.hidden = !isSelected;
+            });
+        });
+    });
 });

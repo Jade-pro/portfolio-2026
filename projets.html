@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Tous les projets de Jade Barthes, classés par catégories : graphisme, photographie, motion design et création interactive.">
+    <meta name="description" content="Découvrez les projets professionnels, personnels et pédagogiques de Jade Barthes.">
     <title>Projets — Jade Barthes</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -29,88 +29,125 @@
     <main id="catalogue">
         <section class="catalogue-intro">
             <h1>Tous les<br><em>projets.</em></h1>
-            <p>Graphisme, photographie, motion design et identité visuelle : <br> un aperçu de mes projets classés par univers.</p>
+            <p>Projets professionnels, personnels et pédagogiques : découvrez mes travaux en graphisme, photographie et création visuelle.</p>
         </section>
 
-        <section class="catalogue-section" aria-labelledby="motion-title">
-            <div class="catalogue-heading">
-                <h2 id="motion-title">Motion design</h2>
-            </div>
-            <div class="catalogue-grid">
-                <a class="work-card catalogue-card" href="Les-theories-de-l-internet-super-media.html">
-                    <span class="work-image"><img src="assets/img/after-effect-image.jpg" alt="" loading="lazy"><span class="project-plus" aria-hidden="true">↗</span></span>
-                    <span class="work-kind">MOTION DESIGN / VULGARISATION</span>
-                    <span class="work-title">Internet Super Média</span>
-                </a>
-            </div>
-        </section>
+        <nav class="catalogue-categories" aria-label="Catégories de projets">
+            <button class="catalogue-category is-active" id="professional-tab" type="button" aria-controls="professional-projects" aria-pressed="true" data-category-target="professional-projects">Projets professionnels</button>
+            <button class="catalogue-category" id="personal-tab" type="button" aria-controls="personal-projects" aria-pressed="false" data-category-target="personal-projects">Projets personnels</button>
+            <button class="catalogue-category" id="educational-tab" type="button" aria-controls="educational-projects" aria-pressed="false" data-category-target="educational-projects">Projets pédagogiques</button>
+        </nav>
 
-        <section class="catalogue-section" aria-labelledby="photo-title">
-            <div class="catalogue-heading">
-                <h2 id="photo-title">Photographie & édition</h2>
-            </div>
-            <div class="catalogue-grid">
-                <a class="work-card catalogue-card" href="Skin-Stories-Project.html">
-                    <span class="work-image"><img src="assets/img/P1162519.jpg" alt="" loading="lazy"><span class="project-plus" aria-hidden="true">↗</span></span>
-                    <span class="work-kind">PHOTOGRAPHIE / ÉDITION</span>
-                    <span class="work-title">Skin Stories</span>
-                </a>
-                <a class="work-card catalogue-card" href="Salon-des-vins-des-vignerons-independants.html">
-                    <span class="work-image"><img src="assets/img/Salon des Vins des Vignerons Indépendants/3.png" alt="" loading="lazy"><span class="project-plus" aria-hidden="true">↗</span></span>
-                    <span class="work-kind">REPORTAGE PHOTOGRAPHIQUE</span>
-                    <span class="work-title">Terroirs vivants</span>
-                </a>
-                <a class="work-card catalogue-card" href="Espingo.html">
-                    <span class="work-image"><img src="assets/img/espingo-photo-scaled.jpg" alt="" loading="lazy"><span class="project-plus" aria-hidden="true">↗</span></span>
-                    <span class="work-kind">REPORTAGE / GRAPHISME</span>
-                    <span class="work-title">Espingo</span>
-                </a>
+        <section class="catalogue-section" id="professional-projects" aria-labelledby="professional-tab">
+            <div class="catalogue-subsection" aria-labelledby="professional-design-title">
+                <div class="catalogue-heading">
+                    <h2 id="professional-design-title">Design & stratégie de communication</h2>
+                </div>
+                <div class="catalogue-grid">
+                    <a class="work-card catalogue-card" href="magescq-tique.html">
+                        <span class="work-image"><img src="assets/img/magescq-tique.png" alt="" loading="lazy"><span class="project-plus" aria-hidden="true">↗</span></span>
+                        <span class="work-kind">IDENTITÉ VISUELLE</span>
+                        <span class="work-title">Magescq'tique</span>
+                    </a>
+                </div>
             </div>
         </section>
 
-        <section class="catalogue-section" aria-labelledby="design-title">
-            <div class="catalogue-heading">
-                <h2 id="design-title">Design & stratégie de communication</h2>
+        <section class="catalogue-section" id="personal-projects" aria-labelledby="personal-tab" hidden>
+            <div class="catalogue-subsection" aria-labelledby="personal-photography-title">
+                <div class="catalogue-heading">
+                    <h2 id="personal-photography-title">Photographie & édition</h2>
+                </div>
+                <div class="catalogue-grid">
+                    <a class="work-card catalogue-card" href="Salon-des-vins-des-vignerons-independants.html">
+                        <span class="work-image"><img src="assets/img/Salon des Vins des Vignerons Indépendants/3.png" alt="" loading="lazy"><span class="project-plus" aria-hidden="true">↗</span></span>
+                        <span class="work-kind">REPORTAGE PHOTOGRAPHIQUE</span>
+                        <span class="work-title">Terroirs vivants</span>
+                    </a>
+                    <a class="work-card catalogue-card" href="Espingo.html">
+                        <span class="work-image"><img src="assets/img/espingo-photo-scaled.jpg" alt="" loading="lazy"><span class="project-plus" aria-hidden="true">↗</span></span>
+                        <span class="work-kind">REPORTAGE / GRAPHISME</span>
+                        <span class="work-title">Espingo</span>
+                    </a>
+                </div>
             </div>
-            <div class="catalogue-grid">
-                <a class="work-card catalogue-card" href="La-Table-Gironde.html">
-                    <span class="work-image"><img src="assets/img/la-table-gironde/affiche-huitres.png" alt="Affiche de campagne La Table Gironde sur les huîtres du Bassin d’Arcachon" loading="lazy"><span class="project-plus" aria-hidden="true">↗</span></span>
-                    <span class="work-kind">DESIGN / STRATÉGIE DE COMMUNICATION</span>
-                    <span class="work-title">La Table Gironde</span>
-                </a>
-                <a class="work-card catalogue-card" href="Diabete-reconnaitre-&amp;-agir.html">
-                    <span class="work-image"><img src="assets/img/liberatori-glucometer-5977172.jpg" alt="" loading="lazy"><span class="project-plus" aria-hidden="true">↗</span></span>
-                    <span class="work-kind">DESIGN / PRÉVENTION</span>
-                    <span class="work-title">Diabète : reconnaître & agir</span>
-                </a>
-                <a class="work-card catalogue-card" href="magescq-tique.html">
-                    <span class="work-image"><img src="assets/img/magescq-tique.png" alt="" loading="lazy"><span class="project-plus" aria-hidden="true">↗</span></span>
-                    <span class="work-kind">IDENTITÉ VISUELLE</span>
-                    <span class="work-title">Magescq'tique</span>
-                </a>
-                <a class="work-card catalogue-card" href="Affiche-ville.html">
-                    <span class="work-image"><img src="assets/img/ARCACHON.jpeg" alt="" loading="lazy"><span class="project-plus" aria-hidden="true">↗</span></span>
-                    <span class="work-kind">ILLUSTRATION / AFFICHE</span>
-                    <span class="work-title">Souvenirs de villes</span>
-                </a>
-                <a class="work-card catalogue-card" href="musee-imprimerie.html">
-                    <span class="work-image"><img src="assets/img/mediatheque.png" alt="" loading="lazy"><span class="project-plus" aria-hidden="true">↗</span></span>
-                    <span class="work-kind">WEB DESIGN</span>
-                    <span class="work-title">Musée de l'Imprimerie</span>
-                </a>
+            <div class="catalogue-subsection" aria-labelledby="personal-illustration-title">
+                <div class="catalogue-heading">
+                    <h2 id="personal-illustration-title">Illustration</h2>
+                </div>
+                <div class="catalogue-grid">
+                    <a class="work-card catalogue-card" href="Affiche-ville.html">
+                        <span class="work-image"><img src="assets/img/ARCACHON.jpeg" alt="" loading="lazy"><span class="project-plus" aria-hidden="true">↗</span></span>
+                        <span class="work-kind">ILLUSTRATION / AFFICHE</span>
+                        <span class="work-title">Souvenirs de villes</span>
+                    </a>
+                    <a class="work-card catalogue-card" href="Inktober-2026.html">
+                        <span class="work-image"><img class="inktober-card-preview" src="assets/img/inktober-2026/02-your-keykid.jpg" alt="Illustration Inktober 2026 : Your Keykid" loading="lazy"><span class="project-plus" aria-hidden="true">↗</span></span>
+                        <span class="work-kind">FAN ART / CARNET PERSONNEL</span>
+                        <span class="work-title">Inktober 2026</span>
+                    </a>
+                </div>
             </div>
         </section>
 
-        <section class="catalogue-section" aria-labelledby="illustration-title">
-            <div class="catalogue-heading">
-                <h2 id="illustration-title">Illustration</h2>
+        <section class="catalogue-section" id="educational-projects" aria-labelledby="educational-tab" hidden>
+            <div class="catalogue-subsection" aria-labelledby="educational-motion-title">
+                <div class="catalogue-heading">
+                    <h2 id="educational-motion-title">Motion design</h2>
+                </div>
+                <div class="catalogue-grid">
+                    <a class="work-card catalogue-card" href="Les-theories-de-l-internet-super-media.html">
+                        <span class="work-image"><img src="assets/img/after-effect-image.jpg" alt="" loading="lazy"><span class="project-plus" aria-hidden="true">↗</span></span>
+                        <span class="work-kind">MOTION DESIGN / VULGARISATION</span>
+                        <span class="work-title">Internet Super Média</span>
+                    </a>
+                </div>
             </div>
-            <div class="catalogue-grid">
-                <a class="work-card catalogue-card" href="comics.html">
-                    <span class="work-image"><img src="assets/img/thumb-1920-1345234.jpeg" alt="" loading="lazy"><span class="project-plus" aria-hidden="true">↗</span></span>
-                    <span class="work-kind">DESSIN / NARRATION</span>
-                    <span class="work-title">The Echo of Heart</span>
-                </a>
+            <div class="catalogue-subsection" aria-labelledby="educational-photography-title">
+                <div class="catalogue-heading">
+                    <h2 id="educational-photography-title">Photographie & édition</h2>
+                </div>
+                <div class="catalogue-grid">
+                    <a class="work-card catalogue-card" href="Skin-Stories-Project.html">
+                        <span class="work-image"><img src="assets/img/P1162519.jpg" alt="" loading="lazy"><span class="project-plus" aria-hidden="true">↗</span></span>
+                        <span class="work-kind">PHOTOGRAPHIE / ÉDITION</span>
+                        <span class="work-title">Skin Stories</span>
+                    </a>
+                </div>
+            </div>
+            <div class="catalogue-subsection" aria-labelledby="educational-design-title">
+                <div class="catalogue-heading">
+                    <h2 id="educational-design-title">Design & stratégie de communication</h2>
+                </div>
+                <div class="catalogue-grid">
+                    <a class="work-card catalogue-card" href="La-Table-Gironde.html">
+                        <span class="work-image"><img src="assets/img/la-table-gironde/affiche-huitres.png" alt="Affiche de campagne La Table Gironde sur les huîtres du Bassin d’Arcachon" loading="lazy"><span class="project-plus" aria-hidden="true">↗</span></span>
+                        <span class="work-kind">DESIGN / STRATÉGIE DE COMMUNICATION</span>
+                        <span class="work-title">La Table Gironde</span>
+                    </a>
+                    <a class="work-card catalogue-card" href="Diabete-reconnaitre-&amp;-agir.html">
+                        <span class="work-image"><img src="assets/img/liberatori-glucometer-5977172.jpg" alt="" loading="lazy"><span class="project-plus" aria-hidden="true">↗</span></span>
+                        <span class="work-kind">DESIGN / PRÉVENTION</span>
+                        <span class="work-title">Diabète : reconnaître & agir</span>
+                    </a>
+                    <a class="work-card catalogue-card" href="musee-imprimerie.html">
+                        <span class="work-image"><img src="assets/img/mediatheque.png" alt="" loading="lazy"><span class="project-plus" aria-hidden="true">↗</span></span>
+                        <span class="work-kind">WEB DESIGN</span>
+                        <span class="work-title">Musée de l'Imprimerie</span>
+                    </a>
+                </div>
+            </div>
+            <div class="catalogue-subsection" aria-labelledby="educational-illustration-title">
+                <div class="catalogue-heading">
+                    <h2 id="educational-illustration-title">Illustration</h2>
+                </div>
+                <div class="catalogue-grid">
+                    <a class="work-card catalogue-card" href="comics.html">
+                        <span class="work-image"><img src="assets/img/thumb-1920-1345234.jpeg" alt="" loading="lazy"><span class="project-plus" aria-hidden="true">↗</span></span>
+                        <span class="work-kind">DESSIN / NARRATION</span>
+                        <span class="work-title">The Echo of Heart</span>
+                    </a>
+                </div>
             </div>
         </section>
 
