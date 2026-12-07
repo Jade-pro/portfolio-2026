@@ -2003,6 +2003,12 @@ footer {
 .project-page .inktober-prompt-poster img { width: 100%; height: auto; display: block; }
 .project-page .inktober-rights-note { margin: 15px 0 0; color: #77718d; font: 10px/1.7 'DM Mono', monospace; }
 .project-page .inktober-missing-note { margin-top: 24px; padding: 16px; border-left: 2px solid #8c7ce0; background: #eeebf7; color: #625e79; font: 11px/1.7 'DM Mono', monospace; }
+.inktober-lightbox .lightbox-close { top: 20px; right: auto; left: 24px; padding: 0; border: 0; background: transparent; line-height: 1; cursor: pointer; }
+.inktober-lightbox .lightbox-prev,
+.inktober-lightbox .lightbox-next { padding: 0; border: 0; background: transparent; line-height: 1; cursor: pointer; }
+.inktober-lightbox .lightbox-viewer { width: min(90vw, 1150px); max-height: 90vh; display: flex; flex-direction: column; align-items: center; gap: 14px; }
+.inktober-lightbox .lightbox-content { max-width: 100%; max-height: 80vh; object-fit: contain; }
+.inktober-lightbox .lightbox-caption { margin: 0; color: #f6f3ff; font: 500 13px 'Space Grotesk', sans-serif; text-align: center; }
 .project-page .story-label { top: 12px; right: 12px; left: auto; padding: 8px 10px; background: #211c40; color: #d4caff; font: 9px 'DM Mono', monospace; letter-spacing: .5px; text-transform: uppercase; }
 .project-page .story-credits { margin: 10px 0 0; color: #8b86a0; font: 10px 'DM Mono', monospace; text-align: right; }
 .project-page .story-desc { max-width: 680px; margin: 15px auto 0; color: #6c6784; font: italic 15px/1.7 'Playfair Display', Georgia, serif; text-align: left; }

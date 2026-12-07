@@ -14,16 +14,29 @@ hoverTargets.forEach(target => {
 // --- LOGIQUE LIGHTBOX ---
 const lightbox = document.getElementById('lightbox');
 const lightboxImg = document.getElementById('lightbox-img');
-const images = Array.from(document.querySelectorAll('.stories-showcase img:not(.card-img)'));
+const lightboxCaption = document.getElementById('lightbox-caption');
+const images = Array.from(document.querySelectorAll('.stories-showcase img:not(.card-img), .inktober-gallery img, .inktober-prompt-poster img'));
 let currentIndex = 0;
 
 if (lightbox) {
+    function showLightboxImage(index) {
+        const img = images[index];
+        lightboxImg.src = img.src;
+        lightboxImg.alt = img.alt;
+
+        if (lightboxCaption) {
+            const artwork = img.closest('.inktober-artwork');
+            const title = artwork ? artwork.querySelector('figcaption h3') : null;
+            lightboxCaption.textContent = title ? title.textContent.trim() : img.alt;
+        }
+    }
+
     images.forEach((img, index) => {
         img.style.cursor = 'pointer';
         img.addEventListener('click', () => {
             lightbox.style.display = 'flex';
-            lightboxImg.src = img.src;
             currentIndex = index;
+            showLightboxImage(currentIndex);
         });
     });
 
@@ -33,12 +46,12 @@ if (lightbox) {
 
     document.querySelector('.lightbox-next').addEventListener('click', () => {
         currentIndex = (currentIndex + 1) % images.length;
-        lightboxImg.src = images[currentIndex].src;
+        showLightboxImage(currentIndex);
     });
 
     document.querySelector('.lightbox-prev').addEventListener('click', () => {
         currentIndex = (currentIndex - 1 + images.length) % images.length;
-        lightboxImg.src = images[currentIndex].src;
+        showLightboxImage(currentIndex);
     });
 
     lightbox.addEventListener('click', (e) => {
